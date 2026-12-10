@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharmeen Rehman · Interdisciplinary Artist</title>
+  <meta name="description" content="Sharmeen Rehman, interdisciplinary artist connecting strategy and design for social & environmental impact." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"></div>
+    <div class="cursor__dot"></div>
+  </div>
+
+  <!-- Navigation / brand -->
+  <header class="nav">
+    <a class="nav__brand" href="#hero" data-magnetic>
+      <span class="nav__name">Sharmeen Rehman</span>
+    </a>
+
+    <nav class="nav__glass" aria-label="Primary">
+      <a href="#hero" class="navBtn is-active" data-nav="hero" title="Home" aria-label="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.4 12 5l8 6.4"/><path d="M6 10.2V19h12v-8.8"/></svg>
+      </a>
+      <a href="#about" class="navBtn" data-nav="about" title="About" aria-label="About">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 19c1.2-3.2 3.6-4.8 6.5-4.8s5.3 1.6 6.5 4.8"/></svg>
+      </a>
+      <a href="#work" class="navBtn" data-nav="work" title="Projects" aria-label="Projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l8 4.3-8 4.3-8-4.3 8-4.3z"/><path d="M4.4 12.2 12 16.2l7.6-4"/><path d="M4.4 15.8 12 19.8l7.6-4"/></svg>
+      </a>
+      <a href="#contact" class="navBtn" data-nav="contact" title="Contact" aria-label="Contact">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.2"/><path d="M4.2 7.2 12 12.5l7.8-5.3"/></svg>
+      </a>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="hero">
+    <canvas class="hero__canvas" id="dots"></canvas>
+
+    <!-- Intro name (center reveal) -->
+    <div class="intro" id="intro">
+      <h1 class="intro__name" aria-hidden="true">
+        <span class="line"><span class="line__inner">SHARMEEN</span></span>
+        <span class="line"><span class="line__inner">REHMAN</span></span>
+      </h1>
+    </div>
+
+    <!-- Hero content (bottom-left) -->
+    <div class="hero__content">
+      <h2 class="hero__title" data-split>Interdisciplinary Artist</h2>
+      <p class="hero__lead">
+        
+      </p>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <span class="hero__scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="about">
+    <div class="about__pin" id="aboutPin">
+      <div class="about__canvas" id="aboutCanvas">
+
+        <h2 class="about__title" id="aboutTitle">
+          <span class="about__word">About</span>
+          <span class="about__word">Me</span>
+          <em class="about__year">'26</em>
+        </h2>
+
+        <!-- expanding About Me card -->
+        <div class="aboutSlot">
+          <div class="aboutCard" id="aboutCard">
+            <button class="aboutCard__toggle" id="aboutToggle" aria-expanded="false" aria-controls="aboutBody">
+              <svg class="aboutCard__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8.2" r="3.6"/>
+                <path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5"/>
+              </svg>
+              <span class="aboutCard__label">About Me</span>
+              <svg class="aboutCard__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9.5l6 6 6-6"/>
+              </svg>
+            </button>
+            <div class="aboutCard__body" id="aboutBody">
+              <div class="aboutCard__bodyInner">
+                <p class="aboutCard__para">
+                  I am an interdisciplinary practitioner with a strong interest in exploring ideas across different mediums. 
+                  My work is rooted in research and developed through experimentation, where I translate concepts into well resolved 
+                  and detailed projects. I enjoy working through processes that involve illustration, 3D exploration, and visual communication, 
+                  including elements of marketing and presentation. For me, design is about understanding an idea deeply and finding the most 
+                  effective way to express it. I’m constantly learning, refining my approach, and pushing myself to create work that is thoughtful,
+                   intentional, and engaging.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- floating skill cards (generated in script.js) -->
+        <div class="skills" id="skillsField" role="list" aria-label="Skills and tools"></div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WORK ===================== -->
+  <section id="work" class="work">
+    <!-- rotating wireframe globe (built in script.js) -->
+    <div class="work__globe" id="workGlobe" aria-hidden="true"></div>
+
+    <div class="work__inner">
+      <p class="work__eyebrow">You&rsquo;ll love my</p>
+
+      <h2 class="work__title">Work</h2>
+
+      <p class="work__lead">
+        
+      </p>
+
+      <!-- horizontally scrollable card track -->
+      <div class="work__track" id="workTrack" role="list" aria-label="Selected work">
+
+        <!-- 1 · WIQ thesis -->
+        <article class="workCard" role="listitem">
+          <button type="button" class="workCard__media m-wiq" data-project="wiq" aria-label="Open case study: WIQ">
+            <span class="m-wiq__tag">Thesis &rsquo;26</span>
+            <span class="m-wiq__big">WIQ</span>
+            <span class="m-wiq__sub">Final&nbsp;year&nbsp;thesis</span>
+          </button>
+          <div class="workCard__meta">
+            <span class="workCard__cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>Thesis project</span>
+            <span class="workCard__credit">WIQ, final year thesis</span>
+          </div>
+        </article>
+
+        <!-- 2 · Motion design -->
+        <article class="workCard" role="listitem">
+          <button type="button" class="workCard__media m-motion" data-project="motion" aria-label="Open case study: Motion design">
+            <span class="m-motion__label">Motion&nbsp;design</span>
+          </button>
+          <div class="workCard__meta">
+            <span class="workCard__cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>Motion design</span>
+            <span class="workCard__credit">Blender &middot; Cinema&nbsp;4D &middot; Unreal&nbsp;Engine</span>
+          </div>
+        </article>
+
+        <!-- 3 · Album design -->
+        <article class="workCard" role="listitem">
+          <button type="button" class="workCard__media m-album" data-project="album" aria-label="Open case study: Album design">
+            <span class="m-album__disc"></span>
+            <span class="m-album__title">Album</span>
+            <span class="m-album__year">LP&nbsp;·&nbsp;01</span>
+          </button>
+          <div class="workCard__meta">
+            <span class="workCard__cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>Album design</span>
+            <span class="workCard__credit">Cover artwork</span>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- pager -->
+      <div class="work__pager">
+        <span class="work__count" id="workCount">(01&ndash;03 / 03)</span>
+        <div class="work__arrows">
+          <button class="work__arrow" id="workPrev" type="button" data-magnetic aria-label="Previous work">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M5 12l6-6M5 12l6 6"/></svg>
+          </button>
+          <button class="work__arrow" id="workNext" type="button" data-magnetic aria-label="Next work">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M19 12l-6-6M19 12l-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- footer -->
+      <div class="work__foot">
+        <p class="work__foot-text">
+          By You, for You.
+        </p>
+        <a class="work__hire" href="#contact" data-magnetic>
+          <span>Contact</span><span class="work__hire-line"></span><span>Us</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="contact">
+    <div class="contact__inner">
+      <h2 class="contact__title">Let&rsquo;s talk<br />about your project</h2>
+
+      <div class="contact__rule"></div>
+
+      <div class="contact__grid">
+        <!-- left: details -->
+        <div class="contact__left">
+          <p class="contact__eyebrow"><span></span>Contact</p>
+          <h3 class="contact__heading">Get in<br />touch</h3>
+
+          <ul class="contact__list">
+            <li class="contact__item">
+              <a href="mailto:shermeen315@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <span>shermeen315@gmail.com</span>
+              </a>
+            </li>
+            <li class="contact__item">
+              <a href="tel:+923210306664">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+                <span>+92 321 0306664</span>
+              </a>
+            </li>
+            <li class="contact__item">
+              <span class="contact__static">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>Lahore, Pakistan</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- right: form -->
+        <form class="contact__form" id="contactForm" novalidate>
+          <p class="form__title">Send Message</p>
+
+          <div class="field">
+            <label for="cName">Name</label>
+            <input id="cName" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="cEmail">Email</label>
+            <input id="cEmail" name="email" type="email" placeholder="name@email.com" required />
+          </div>
+          <div class="field">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" name="message" rows="5" placeholder="Type your message…" required></textarea>
+          </div>
+
+          <button class="form__submit" type="submit" data-magnetic>Send Message</button>
+          <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECT OVERLAY ===================== -->
+  <div class="po" id="projectOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project case study">
+    <div class="po__glass" id="poGlass"></div>
+    <div class="po__sheet" id="poSheet">
+      <div class="po__viewport" id="poViewport" data-lenis-prevent>
+        <div class="po__content" id="poContent"></div>
+      </div>
+    </div>
+    <button class="po__close" id="poClose" type="button" aria-label="Close case study">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <!-- hidden source content for each project (cloned into the overlay) -->
+  <div id="projectData" hidden>
+
+    <!-- ============ WIQ ============ -->
+    <article class="case case--wiq" data-project="wiq">
+      <header class="case__hero">
+        <p class="case__kicker">Mirror &middot; Smart Atelier</p>
+        <div class="case__brandmark">W<span class="case__brandmark-q">I</span>Q<span class="case__dot">.</span></div>
+        <h1 class="case__lede">A closet full of clothes.<br /><em>Nothing to wear.</em></h1>
+        <p class="case__intro">WIQ is a wardrobe intelligence system that turns your closet from cluttered storage into a clear, structured experience, one that knows what you own, how often you wear it, and what actually deserves your Tuesday morning.</p>
+        <ul class="case__facts">
+          <li><span>Type</span>Solo thesis</li>
+          <li><span>Year</span>2026</li>
+          <li><span>Role</span>Research &middot; Strategy &middot; Brand &middot; UI</li>
+        </ul>
+      </header>
+
+      <div class="case__palette" aria-hidden="true">
+        <span style="background:#2B2626"></span>
+        <span style="background:#AC274F"></span>
+        <span style="background:#E8B4B8"></span>
+        <span style="background:#C9A96E"></span>
+        <span style="background:#FCEEEF"></span>
+        <span style="background:#FDFDF9;border:1px solid rgba(43,38,38,.14)"></span>
+      </div>
+
+      <section class="case__block">
+        <p class="case__eyebrow">01 &middot; Overview</p>
+        <h2 class="case__h">Rediscover what you already own.</h2>
+        <p>WIQ works across both physical and digital space. A small team organises and digitises your real wardrobe, and an app surfaces forgotten pieces, suggests outfits from clothes you already own, and helps you shop with intention instead of impulse. This was my solo thesis project, I handled the research, strategy, brand identity, and interface design end to end.</p>
+      </section>
+
+      <section class="case__block case__block--dark">
+        <p class="case__eyebrow">02 &middot; The problem</p>
+        <h2 class="case__h">&ldquo;I have nothing to wear.&rdquo;</h2>
+        <div class="case__stats">
+          <div><b>103</b><span>pieces owned on average</span></div>
+          <div><b>80%</b><span>sits unworn &amp; forgotten</span></div>
+          <div><b>68%</b><span>regret impulse purchases</span></div>
+        </div>
+        <p>We buy more but feel less, and the cycle repeats, scroll, tap, buy, forget. There's no system to rediscover what we already own, and no intelligence to help us dress with intention. Existing solutions ask too much: cataloguing your own wardrobe means photographing every item, sorting it, and uploading it all, so much manual work that it never actually happens.</p>
+      </section>
+
+      <section class="case__block">
+        <p class="case__eyebrow">The shift</p>
+        <div class="case__trio">
+          <div><h3>You may not do it yourself</h3><p>Photographing, sorting and uploading everything is too much work, so it never happens.</p></div>
+          <div><h3>We do it for you</h3><p>A small team goes through your closet, photographs everything, and sets it up. No effort on your end.</p></div>
+          <div><h3>It feels lighter</h3><p>No mental load, no overthinking. You can finally see and use what you already have.</p></div>
+        </div>
+      </section>
+
+      <section class="case__block">
+        <p class="case__eyebrow">03 &middot; Research</p>
+        <h2 class="case__h">A seeing problem, not a shopping problem.</h2>
+        <p>I grounded the project in conversations with real people about how they actually dress. The same tension surfaced again and again: the frustration wasn't about owning too little, it was about not being able to find, remember, or make decisions about what they already owned. That reframed the whole brief.</p>
+        <div class="case__cols">
+          <div>
+            <h3>Demographics</h3>
+            <p>Ages 16&ndash;35 &middot; urban &amp; digitally active &middot; a South Asian and diaspora core audience.</p>
+          </div>
+          <div>
+            <h3>Psychographics</h3>
+            <p>Enjoys styling more than shopping &middot; repeats outfits without overthinking &middot; treats clothes as expression &middot; wants getting dressed to feel easy.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="case__block">
+        <p class="case__eyebrow">04 &middot; Direction</p>
+        <h2 class="case__h">Closer to a cosmetics brand than a productivity tool.</h2>
+        <p>The visual direction lands on a confident, editorial version of premium, the feeling of a beauty campaign more than a utility app. Two moods hold the system together: <em>eyeliner black</em> as a bold, luxury-cosmetics base, and a deep, warm <em>pink</em> that brings energy and personality. Soft pearl, blush, champagne and rose dust keep the interface light and breathable, so the boldness lives in the brand moments and the product stays calm and usable. A recurring silk-thread motif ties the physical to the digital.</p>
+      </section>
+
+      <section class="case__block">
+        <p class="case__eyebrow">05 &middot; Typography</p>
+        <div class="case__type">
+          <div class="case__type-spec">
+            <span class="case__type-name">Playfair Display</span>
+            <p class="case__type-sample case__type-sample--serif">She already has everything she needs.</p>
+            <span class="case__type-role">Display serif, emotion &amp; personality</span>
+          </div>
+          <div class="case__type-spec">
+            <span class="case__type-name">DM Sans</span>
+            <p class="case__type-sample case__type-sample--sans">Wardrobe Intelligence, 1234567890</p>
+            <span class="case__type-role">Clean sans, clarity &amp; function</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="case__block">
+        <p class="case__eyebrow">06 &middot; Colour</p>
+        <h2 class="case__h">Colour has meaning.</h2>
+        <div class="case__swatches">
+          <div class="sw"><span class="sw__chip" style="background:#2B2626"></span><b>Eyeliner Black</b><i>#2B2626</i><em>Text &middot; headlines &middot; navigation</em></div>
+          <div class="sw"><span class="sw__chip" style="background:#AC274F"></span><b>Deep Pink</b><i>#AC274F</i><em>CTAs &middot; accents &middot; brand mark</em></div>
+          <div class="sw"><span class="sw__chip" style="background:#FDFDF9;border:1px solid rgba(43,38,38,.12)"></span><b>Soft Pearl</b><i>#FDFDF9</i><em>Page backgrounds &middot; canvas</em></div>
+          <div class="sw"><span class="sw__chip" style="background:#FCEEEF"></span><b>Blush Pink</b><i>#FCEEEF</i><em>Cards &middot; hovers &middot; tags</em></div>
+          <div class="sw"><span class="sw__chip" style="background:#C9A96E"></span><b>Champagne</b><i>#C9A96E</i><em>Premium accents &middot; badges</em></div>
+          <div class="sw"><span class="sw__chip" style="background:#E8B4B8"></span><b>Rose Dust</b><i>#E8B4B8</i><em>Illustration &middot; dividers</em></div>
+        </div>
+      </section>
+
+      <section class="case__block">
+        <p class="case__eyebrow">07 &middot; The system</p>
+        <h2 class="case__h">From screen to wardrobe. Pixel to fabric.</h2>
+        <p>The identity extends into real product surfaces, outfit cards with match scores, a floating menu (Vault, AI&nbsp;Match, OOTD, Saved, Intercept), and a smart-mirror concept, carrying the same brand language from digital to physical. The playful campaign line, <em>&ldquo;Drag. Drop. Slay.&rdquo;</em>, shows the brand can be premium without taking itself too seriously.</p>
+        <div class="case__shots" data-shots="wiq">
+          <figure class="case__shot">
+            <img src="images/WEBAPP%201.png" alt="WIQ app, Today, the daily edit screen" loading="lazy" />
+            <figcaption>Today, daily edit</figcaption>
+          </figure>
+          <figure class="case__shot">
+            <img src="images/WEBAPP%202.png" alt="WIQ app, Closet, your wardrobe" loading="lazy" />
+            <figcaption>Closet, your wardrobe</figcaption>
+          </figure>
+          <figure class="case__shot">
+            <img src="images/WEBAPP3.png" alt="WIQ app, Builder, compose a look" loading="lazy" />
+            <figcaption>Builder, compose a look</figcaption>
+          </figure>
+          <figure class="case__shot">
+            <img src="images/WEBAPP4.png" alt="WIQ app, You, style profile" loading="lazy" />
+            <figcaption>You, style profile</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <footer class="case__end">
+        <p>WIQ, Wardrobe Intelligence</p>
+        <h2 class="case__h">She already has everything she needs.</h2>
+      </footer>
+    </article>
+
+    <!-- ============ placeholders ============ -->
+    <article class="case case--motion" data-project="motion">
+      <header class="case__hero">
+        <p class="case__kicker">Motion design &middot; 3D</p>
+        <h1 class="case__lede">Same tools,<br /><em>different emotions.</em></h1>
+        <p class="case__intro">Motion design is where I go to experiment. These two pieces are self-directed, no brief, no client, built purely to learn Unreal Engine and Cinema 4D, and to push how much mood I could get out of a 3D scene.</p>
+        <p>I deliberately chose two worlds that feel like opposites, because the thing I was really testing wasn't how to model or render, but how to make a space <em>feel</em> a certain way. One is soft and dreamlike; the other is dark and cinematic. Same tools, completely different emotions.</p>
+        <ul class="case__facts">
+          <li><span>Discipline</span>Self-directed &middot; 3D</li>
+          <li><span>Tools</span>Cinema&nbsp;4D &middot; Unreal&nbsp;Engine</li>
+        </ul>
+      </header>
+
+      <section class="case__block">
+        <p class="case__eyebrow">01 &middot; The dreamscape</p>
+        <h2 class="case__h">Soft, weightless, slightly unreal.</h2>
+        <p>The first piece is a small storybook house floating inside a huge, billowing cloud formation, all washed in pastel pinks, blues, and lilacs. A marbled path leads your eye toward its glowing windows, sitting right at the heart of the frame. This one was an exercise in softness, volume, colour, and light working together to make something feel weightless and slightly unreal, like a page pulled out of a picture book. I wanted it to feel like a place you'd wander into in a dream and not quite be able to explain afterward.</p>
+        <figure class="case__reel">
+          <video class="case__video" controls loop muted playsinline preload="metadata">
+            <source src="videos/dreamscape.mp4" type="video/mp4" />
+          </video>
+          <figcaption>The dreamscape</figcaption>
+        </figure>
+      </section>
+
+      <section class="case__block">
+        <p class="case__eyebrow">02 &middot; The dark room</p>
+        <h2 class="case__h">One light doing all the emotional work.</h2>
+        <p>The second piece is the exact opposite in spirit. It's a worn, atmospheric interior, a birdcage, an old wheelchair, deep blue shadow cut by a single shaft of warm light across the floor. Where the dreamscape leans on colour and softness, this one is entirely about lighting. I was interested in how much tension you can build with restraint: darkness, contrast, and one light source doing all the emotional work. It's quieter and more unsettling, and that was the point, to see if I could make a still room feel like something's about to happen.</p>
+        <figure class="case__reel">
+          <video class="case__video" controls loop muted playsinline preload="metadata">
+            <source src="videos/darkroom.mp4" type="video/mp4" />
+          </video>
+          <figcaption>The dark room</figcaption>
+        </figure>
+      </section>
+
+      <footer class="case__end">
+        <p>The takeaway</p>
+        <h2 class="case__h">A world someone actually feels.</h2>
+        <p class="case__end-note">Putting these two side by side is the whole idea. The same toolset can produce a soft fantasy or a tense, cinematic space, and moving between them taught me to control not just how a scene looks but how it lands emotionally. That's the part of motion design I care about most, not the technical checklist, but building a world someone actually feels when they look at it.</p>
+      </footer>
+    </article>
+
+    <article class="case case--soon" data-project="album">
+      <div class="case__soon">
+        <p class="case__kicker">Album design</p>
+        <h1 class="case__lede">Cover artwork.</h1>
+        <p class="case__intro">Full case study coming soon, concept, artwork and layout.</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

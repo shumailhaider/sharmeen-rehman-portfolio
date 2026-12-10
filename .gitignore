@@ -1,0 +1,5 @@
+# macOS clutter
+.DS_Store
+
+# Local editor/assistant settings
+.claude/
